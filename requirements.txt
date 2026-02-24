@@ -1,0 +1,6 @@
+flask
+flask-ngrok
+tensorflow
+numpy
+PyQt5
+requests
